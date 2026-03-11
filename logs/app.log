@@ -1,0 +1,6 @@
+2026-03-11 23:02:20 | ERROR    | app | HTTP error on GET /error/http: status=400 detail=Bad request demo error
+2026-03-11 23:05:31 | INFO     | app | GET / called
+2026-03-11 23:06:21 | ERROR    | app | HTTP error on GET /error/http: status=400 detail=Bad request demo error
+2026-03-11 23:07:01 | ERROR    | app | Unhandled error on GET /error/runtime
+2026-03-11 23:08:36 | ERROR    | app | Unhandled error on GET /error/runtime: RuntimeError: Runtime demo error
+2026-03-11 23:08:52 | ERROR    | app | Unhandled error on GET /error/zero-division: ZeroDivisionError: division by zero
